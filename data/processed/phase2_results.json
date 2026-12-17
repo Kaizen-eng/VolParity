@@ -1,0 +1,428 @@
+{
+  "spy_ablation": {
+    "n_base_features": 37,
+    "n_enriched_features": 47,
+    "new_stress_features": [
+      "VIX_Term_Ratio",
+      "VIX_Term_Spread",
+      "VIX_Term_Inverted",
+      "VIX_Term_Chg_5d",
+      "Credit_Spread_Ret_1d",
+      "Credit_Spread_Ret_5d",
+      "Credit_Spread_Ret_21d",
+      "HYG_RV_5d",
+      "TLT_RV_5d",
+      "IWM_SPY_Spread_5d"
+    ],
+    "blend_weights": {
+      "ridge": 0.75,
+      "gb": 0.25
+    },
+    "ablation_table": [
+      {
+        "Model": "Naive Persistence (RV_5d)",
+        "RMSE": 11.1427,
+        "MAE": 6.5522,
+        "MAPE_Pct": 48.18,
+        "R2": -0.0361,
+        "QLIKE": 1.1059
+      },
+      {
+        "Model": "HAR-RV (Corsi 2009)",
+        "RMSE": 9.7763,
+        "MAE": 5.8316,
+        "MAPE_Pct": 45.3,
+        "R2": 0.2024,
+        "QLIKE": 0.6265
+      },
+      {
+        "Model": "Phase 1 Base Ridge (37 feats)",
+        "RMSE": 8.2745,
+        "MAE": 5.0267,
+        "MAPE_Pct": 38.72,
+        "R2": 0.4286,
+        "QLIKE": 0.4786
+      },
+      {
+        "Model": "Phase 1 Base Blend (Ridge+GB)",
+        "RMSE": 8.2215,
+        "MAE": 4.9395,
+        "MAPE_Pct": 38.58,
+        "R2": 0.4359,
+        "QLIKE": 0.4584
+      },
+      {
+        "Model": "Phase 2 Enriched Ridge (+10 stress feats)",
+        "RMSE": 8.3236,
+        "MAE": 4.8895,
+        "MAPE_Pct": 35.73,
+        "R2": 0.4218,
+        "QLIKE": 0.5228
+      },
+      {
+        "Model": "Phase 2 Enriched GB (+10 stress feats)",
+        "RMSE": 8.44,
+        "MAE": 4.9317,
+        "MAPE_Pct": 39.0,
+        "R2": 0.4055,
+        "QLIKE": 0.466
+      },
+      {
+        "Model": "Phase 2 Enriched Blend (Ridge+GB)",
+        "RMSE": 8.2813,
+        "MAE": 4.8584,
+        "MAPE_Pct": 36.22,
+        "R2": 0.4277,
+        "QLIKE": 0.4894
+      }
+    ],
+    "bootstrap_tests": {
+      "enriched_blend_minus_base_ridge_rmse": {
+        "point": 0.0067,
+        "ci_low": -0.2173,
+        "ci_high": 0.1788,
+        "significant_improvement": false
+      },
+      "enriched_blend_minus_base_ridge_qlike": {
+        "point": 0.0108,
+        "ci_low": -0.031,
+        "ci_high": 0.0607,
+        "significant_improvement": false
+      },
+      "enriched_blend_minus_har_rmse": {
+        "point": -1.4951,
+        "ci_low": -2.632,
+        "ci_high": -0.5492,
+        "significant_improvement": true
+      },
+      "enriched_blend_minus_naive_rmse": {
+        "point": -2.8615,
+        "ci_low": -5.8663,
+        "ci_high": -0.9049,
+        "significant_improvement": true
+      },
+      "enriched_blend_minus_naive_qlike": {
+        "point": -0.6164,
+        "ci_low": -1.0708,
+        "ci_high": -0.2734,
+        "significant_improvement": true
+      }
+    },
+    "top_12_features": [
+      {
+        "Feature": "RV_5d",
+        "RMSE_Increase_Mean": 0.1679,
+        "RMSE_Increase_Std": 0.0516
+      },
+      {
+        "Feature": "VIX_Term_Ratio",
+        "RMSE_Increase_Mean": 0.1256,
+        "RMSE_Increase_Std": 0.0392
+      },
+      {
+        "Feature": "VIX_Close",
+        "RMSE_Increase_Mean": 0.1025,
+        "RMSE_Increase_Std": 0.0366
+      },
+      {
+        "Feature": "VIX_Term_Spread",
+        "RMSE_Increase_Mean": 0.0906,
+        "RMSE_Increase_Std": 0.0352
+      },
+      {
+        "Feature": "Dist_SMA20_Pct",
+        "RMSE_Increase_Mean": 0.0716,
+        "RMSE_Increase_Std": 0.0154
+      },
+      {
+        "Feature": "VIX_Change_5d",
+        "RMSE_Increase_Mean": 0.0608,
+        "RMSE_Increase_Std": 0.013
+      },
+      {
+        "Feature": "Dist_SMA200_Pct",
+        "RMSE_Increase_Mean": 0.0591,
+        "RMSE_Increase_Std": 0.0113
+      },
+      {
+        "Feature": "Ret_Lag1",
+        "RMSE_Increase_Mean": 0.0521,
+        "RMSE_Increase_Std": 0.0147
+      },
+      {
+        "Feature": "RV_Ratio_5_22",
+        "RMSE_Increase_Mean": 0.0401,
+        "RMSE_Increase_Std": 0.0159
+      },
+      {
+        "Feature": "VIX_RV22_Spread",
+        "RMSE_Increase_Mean": 0.0391,
+        "RMSE_Increase_Std": 0.0125
+      },
+      {
+        "Feature": "Overnight_Gap_Pct",
+        "RMSE_Increase_Mean": 0.036,
+        "RMSE_Increase_Std": 0.012
+      },
+      {
+        "Feature": "VIX_Term_Inverted",
+        "RMSE_Increase_Mean": 0.0307,
+        "RMSE_Increase_Std": 0.0158
+      }
+    ]
+  },
+  "multi_asset_vol": {
+    "assets": {
+      "SPY": "U.S. Large-Cap Equities (S&P 500)",
+      "QQQ": "U.S. Tech / Growth Equities (Nasdaq-100)",
+      "IWM": "U.S. Small-Cap Equities (Russell 2000)",
+      "TLT": "U.S. Long-Term Treasury Bonds (20+ Yr)",
+      "GLD": "Gold Bullion ETF (Inflation / Crisis Hedge)"
+    },
+    "evaluation_table": [
+      {
+        "Asset": "SPY",
+        "Asset_Class": "U.S. Large-Cap Equities (S&P 500)",
+        "Blend_W_Ridge": 0.75,
+        "Naive_RMSE": 11.1427,
+        "HAR_RMSE": 9.7763,
+        "Blend_RMSE": 8.2813,
+        "Blend_MAE": 4.8584,
+        "Blend_R2": 0.4277,
+        "Blend_QLIKE": 0.4894,
+        "Naive_QLIKE": 1.1059,
+        "RMSE_Gain_vs_Naive_Pct": 25.7,
+        "RMSE_Gain_vs_HAR_Pct": 15.3,
+        "Significant_vs_Naive": true,
+        "CI_vs_Naive": "[-5.87, -0.90]"
+      },
+      {
+        "Asset": "QQQ",
+        "Asset_Class": "U.S. Tech / Growth Equities (Nasdaq-100)",
+        "Blend_W_Ridge": 0.65,
+        "Naive_RMSE": 12.8374,
+        "HAR_RMSE": 11.0779,
+        "Blend_RMSE": 9.5942,
+        "Blend_MAE": 6.4881,
+        "Blend_R2": 0.3985,
+        "Blend_QLIKE": 0.4305,
+        "Naive_QLIKE": 1.0277,
+        "RMSE_Gain_vs_Naive_Pct": 25.3,
+        "RMSE_Gain_vs_HAR_Pct": 13.4,
+        "Significant_vs_Naive": true,
+        "CI_vs_Naive": "[-5.98, -1.11]"
+      },
+      {
+        "Asset": "IWM",
+        "Asset_Class": "U.S. Small-Cap Equities (Russell 2000)",
+        "Blend_W_Ridge": 0.25,
+        "Naive_RMSE": 12.6694,
+        "HAR_RMSE": 10.6259,
+        "Blend_RMSE": 10.1668,
+        "Blend_MAE": 6.5428,
+        "Blend_R2": 0.0345,
+        "Blend_QLIKE": 0.4552,
+        "Naive_QLIKE": 0.9676,
+        "RMSE_Gain_vs_Naive_Pct": 19.8,
+        "RMSE_Gain_vs_HAR_Pct": 4.3,
+        "Significant_vs_Naive": true,
+        "CI_vs_Naive": "[-3.73, -1.42]"
+      },
+      {
+        "Asset": "TLT",
+        "Asset_Class": "U.S. Long-Term Treasury Bonds (20+ Yr)",
+        "Blend_W_Ridge": 0.25,
+        "Naive_RMSE": 6.279,
+        "HAR_RMSE": 5.0311,
+        "Blend_RMSE": 5.0915,
+        "Blend_MAE": 3.8674,
+        "Blend_R2": -0.1392,
+        "Blend_QLIKE": 0.2619,
+        "Naive_QLIKE": 0.6561,
+        "RMSE_Gain_vs_Naive_Pct": 18.9,
+        "RMSE_Gain_vs_HAR_Pct": -1.2,
+        "Significant_vs_Naive": true,
+        "CI_vs_Naive": "[-1.89, -0.46]"
+      },
+      {
+        "Asset": "GLD",
+        "Asset_Class": "Gold Bullion ETF (Inflation / Crisis Hedge)",
+        "Blend_W_Ridge": 0.2,
+        "Naive_RMSE": 8.392,
+        "HAR_RMSE": 7.621,
+        "Blend_RMSE": 7.2804,
+        "Blend_MAE": 4.9924,
+        "Blend_R2": 0.1799,
+        "Blend_QLIKE": 0.3425,
+        "Naive_QLIKE": 0.5226,
+        "RMSE_Gain_vs_Naive_Pct": 13.2,
+        "RMSE_Gain_vs_HAR_Pct": 4.5,
+        "Significant_vs_Naive": false,
+        "CI_vs_Naive": "[-2.93, 0.35]"
+      }
+    ]
+  },
+  "risk_parity_backtest": {
+    "tx_cost_bps": 2.0,
+    "test_start": "2024-07-01",
+    "test_end": "2025-12-23",
+    "n_days": 373,
+    "performance_table": [
+      {
+        "Strategy": "Buy & Hold SPY",
+        "Total_Return_Pct": 28.91,
+        "Ann_Return_Pct": 18.72,
+        "Ann_Vol_Pct": 17.95,
+        "Sharpe_Ratio": 1.04,
+        "Sortino_Ratio": 0.99,
+        "Max_Drawdown_Pct": -18.76,
+        "Calmar_Ratio": 1.0,
+        "Avg_Daily_Turnover_Pct": 0.0
+      },
+      {
+        "Strategy": "Classic 60/40 (SPY/TLT)",
+        "Total_Return_Pct": 19.45,
+        "Ann_Return_Pct": 12.76,
+        "Ann_Vol_Pct": 12.13,
+        "Sharpe_Ratio": 1.05,
+        "Sortino_Ratio": 1.03,
+        "Max_Drawdown_Pct": -12.7,
+        "Calmar_Ratio": 1.0,
+        "Avg_Daily_Turnover_Pct": 0.0
+      },
+      {
+        "Strategy": "Equal-Weight (5 ETFs)",
+        "Total_Return_Pct": 35.74,
+        "Ann_Return_Pct": 22.93,
+        "Ann_Vol_Pct": 13.32,
+        "Sharpe_Ratio": 1.72,
+        "Sortino_Ratio": 1.7,
+        "Max_Drawdown_Pct": -12.84,
+        "Calmar_Ratio": 1.79,
+        "Avg_Daily_Turnover_Pct": 0.0
+      },
+      {
+        "Strategy": "Trailing Risk Parity (1/RV22)",
+        "Total_Return_Pct": 32.7,
+        "Ann_Return_Pct": 21.06,
+        "Ann_Vol_Pct": 11.63,
+        "Sharpe_Ratio": 1.81,
+        "Sortino_Ratio": 1.77,
+        "Max_Drawdown_Pct": -10.59,
+        "Calmar_Ratio": 1.99,
+        "Avg_Daily_Turnover_Pct": 2.78
+      },
+      {
+        "Strategy": "ML Forecast Risk Parity",
+        "Total_Return_Pct": 34.81,
+        "Ann_Return_Pct": 22.36,
+        "Ann_Vol_Pct": 11.75,
+        "Sharpe_Ratio": 1.9,
+        "Sortino_Ratio": 1.87,
+        "Max_Drawdown_Pct": -10.55,
+        "Calmar_Ratio": 2.12,
+        "Avg_Daily_Turnover_Pct": 2.72
+      },
+      {
+        "Strategy": "10% Vol-Targeted ML Risk Parity",
+        "Total_Return_Pct": 30.75,
+        "Ann_Return_Pct": 19.86,
+        "Ann_Vol_Pct": 11.07,
+        "Sharpe_Ratio": 1.79,
+        "Sortino_Ratio": 1.66,
+        "Max_Drawdown_Pct": -8.92,
+        "Calmar_Ratio": 2.23,
+        "Avg_Daily_Turnover_Pct": 4.12
+      }
+    ],
+    "avg_ml_rp_weights_pct": {
+      "SPY": 24.4,
+      "QQQ": 17.1,
+      "IWM": 15.9,
+      "TLT": 22.5,
+      "GLD": 20.0
+    },
+    "avg_vt_gross_exposure": 1.051,
+    "realized_risk_contributions_pct": {
+      "Equal-Weight (5 ETFs)": {
+        "SPY": 24.7,
+        "QQQ": 30.2,
+        "IWM": 29.9,
+        "TLT": 4.9,
+        "GLD": 10.4
+      },
+      "Trailing Risk Parity (1/RV22)": {
+        "SPY": 30.2,
+        "QQQ": 27.1,
+        "IWM": 23.1,
+        "TLT": 8.6,
+        "GLD": 11.0
+      },
+      "ML Forecast Risk Parity": {
+        "SPY": 31.3,
+        "QQQ": 26.7,
+        "IWM": 24.3,
+        "TLT": 6.5,
+        "GLD": 11.2
+      }
+    },
+    "bootstrap_comparisons": {
+      "ml_rp_vs_spy": {
+        "vol_diff_pct": {
+          "point": -6.2,
+          "ci_low": -9.48,
+          "ci_high": -3.22,
+          "significant_lower_vol": true
+        },
+        "sharpe_diff": {
+          "point": 0.86,
+          "ci_low": -0.13,
+          "ci_high": 1.74,
+          "significant_higher_sharpe": false
+        }
+      },
+      "ml_rp_vs_ew": {
+        "vol_diff_pct": {
+          "point": -1.56,
+          "ci_low": -2.57,
+          "ci_high": -0.72,
+          "significant_lower_vol": true
+        },
+        "sharpe_diff": {
+          "point": 0.18,
+          "ci_low": -0.12,
+          "ci_high": 0.45,
+          "significant_higher_sharpe": false
+        }
+      },
+      "ml_rp_vs_6040": {
+        "vol_diff_pct": {
+          "point": -0.37,
+          "ci_low": -1.7,
+          "ci_high": 0.92,
+          "significant_lower_vol": false
+        },
+        "sharpe_diff": {
+          "point": 0.85,
+          "ci_low": 0.16,
+          "ci_high": 1.7,
+          "significant_higher_sharpe": true
+        }
+      },
+      "vt_ml_rp_vs_spy": {
+        "vol_diff_pct": {
+          "point": -6.88,
+          "ci_low": -12.33,
+          "ci_high": -2.4,
+          "significant_lower_vol": true
+        },
+        "sharpe_diff": {
+          "point": 0.75,
+          "ci_low": -0.59,
+          "ci_high": 1.79,
+          "significant_higher_sharpe": false
+        }
+      }
+    }
+  }
+}

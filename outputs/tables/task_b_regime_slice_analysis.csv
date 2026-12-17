@@ -1,0 +1,6 @@
+Slice_Type,Regime,N_Days,Mean_Actual_RV5,Naive_RMSE,HAR_RV_RMSE,Winner_RMSE,Winner_MAE,Winner_Bias,RMSE_Gain_vs_Naive_Pct
+VIX_Regime,High Vol (VIX>25),24,31.53,29.6,23.8,17.92,13.76,2.23,39.5
+VIX_Regime,Low Vol (VIX<15),57,10.94,6.29,5.48,5.51,4.3,-2.27,12.4
+VIX_Regime,Normal (VIX 15-25),292,13.27,8.88,8.35,7.42,4.37,-0.37,16.4
+Trend_Regime,Downtrend (<SMA200),42,30.86,27.8,24.41,20.11,13.83,-4.17,27.7
+Trend_Regime,Uptrend (>=SMA200),331,11.96,6.47,5.66,5.08,3.84,-0.03,21.5

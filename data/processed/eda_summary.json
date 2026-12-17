@@ -1,0 +1,152 @@
+{
+  "n_rows": 2514,
+  "date_start": "2016-01-04",
+  "date_end": "2025-12-31",
+  "missing_dates_raw": {
+    "TNX_Close": [
+      "2016-11-11"
+    ]
+  },
+  "invalid_ohlc_rows": 0,
+  "duplicate_dates": 0,
+  "spy_start_close": 169.05,
+  "spy_end_close": 676.64,
+  "total_return_pct": 300.25,
+  "cagr_pct": 14.89,
+  "annualized_volatility_pct": 18.05,
+  "mean_10y_yield_pct": 2.69,
+  "sharpe_excess_vs_10y": 0.68,
+  "max_drawdown_pct": -33.72,
+  "max_drawdown_date": "2020-03-23",
+  "return_mean_daily_pct": 0.0552,
+  "return_std_daily_pct": 1.1369,
+  "return_skewness": -0.604,
+  "return_excess_kurtosis": 15.12,
+  "jarque_bera_stat": 24095.6,
+  "jarque_bera_pvalue": 0.0,
+  "n_anomalies_z35": 26,
+  "top_5_anomalies": [
+    {
+      "Date": "2020-03-16",
+      "SPY_Close": 218.09,
+      "Daily_Return_Pct": -10.94,
+      "Z_Score": -10.24,
+      "VIX_Close": 82.69
+    },
+    {
+      "Date": "2020-03-12",
+      "SPY_Close": 225.6,
+      "Daily_Return_Pct": -9.57,
+      "Z_Score": -8.89,
+      "VIX_Close": 75.47
+    },
+    {
+      "Date": "2025-04-09",
+      "SPY_Close": 539.67,
+      "Daily_Return_Pct": 10.5,
+      "Z_Score": 8.74,
+      "VIX_Close": 33.62
+    },
+    {
+      "Date": "2020-03-24",
+      "SPY_Close": 222.39,
+      "Daily_Return_Pct": 9.06,
+      "Z_Score": 7.58,
+      "VIX_Close": 61.67
+    },
+    {
+      "Date": "2020-03-09",
+      "SPY_Close": 249.35,
+      "Daily_Return_Pct": -7.81,
+      "Z_Score": -7.2,
+      "VIX_Close": 54.46
+    }
+  ],
+  "stationarity_tests": [
+    {
+      "series": "SPY_Close (Raw Price)",
+      "adf_stat": 0.7582,
+      "adf_pvalue": 0.9909303154893659,
+      "adf_lags": 9,
+      "kpss_stat": 7.5038,
+      "kpss_pvalue": 0.01,
+      "kpss_lags": 30,
+      "verdict": "Non-stationary I(1)"
+    },
+    {
+      "series": "SPY_LogRet (Daily Log Return)",
+      "adf_stat": -16.1954,
+      "adf_pvalue": 4.1290794724080554e-29,
+      "adf_lags": 8,
+      "kpss_stat": 0.0284,
+      "kpss_pvalue": 0.1,
+      "kpss_lags": 4,
+      "verdict": "Stationary I(0)"
+    },
+    {
+      "series": "RV_5d (5-Day Realized Volatility %)",
+      "adf_stat": -5.9167,
+      "adf_pvalue": 2.5626741115084903e-07,
+      "adf_lags": 24,
+      "kpss_stat": 0.426,
+      "kpss_pvalue": 0.06593080299658696,
+      "kpss_lags": 28,
+      "verdict": "Stationary I(0)"
+    },
+    {
+      "series": "VIX_Close (Implied Volatility)",
+      "adf_stat": -5.3265,
+      "adf_pvalue": 4.825104347809437e-06,
+      "adf_lags": 9,
+      "kpss_stat": 0.9608,
+      "kpss_pvalue": 0.01,
+      "kpss_lags": 29,
+      "verdict": "Trend/Borderline stationary"
+    }
+  ],
+  "ljung_box": {
+    "returns": {
+      "lag_5": {
+        "stat": 77.52,
+        "pvalue": 2.7686182132176756e-15
+      },
+      "lag_10": {
+        "stat": 216.38,
+        "pvalue": 6.114150448529798e-41
+      },
+      "lag_20": {
+        "stat": 259.94,
+        "pvalue": 1.1228748851522258e-43
+      }
+    },
+    "squared_returns": {
+      "lag_5": {
+        "stat": 1762.84,
+        "pvalue": 0.0
+      },
+      "lag_10": {
+        "stat": 2606.05,
+        "pvalue": 0.0
+      },
+      "lag_20": {
+        "stat": 3028.12,
+        "pvalue": 0.0
+      }
+    }
+  },
+  "best_month": {
+    "month": "Nov",
+    "ann_return_pct": 51.24
+  },
+  "worst_month": {
+    "month": "Sep",
+    "ann_return_pct": -16.12
+  },
+  "highest_vol_month": {
+    "month": "Mar",
+    "ann_vol_pct": 32.18
+  },
+  "spy_vix_corr": -0.791,
+  "spy_qqq_corr": 0.933,
+  "spy_gld_corr": 0.051
+}

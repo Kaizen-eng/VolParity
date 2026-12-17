@@ -1,0 +1,7 @@
+Strategy,Total_Return_Pct,Ann_Return_Pct,Ann_Vol_Pct,Sharpe_Ratio,Sortino_Ratio,Max_Drawdown_Pct,Calmar_Ratio,Avg_Daily_Turnover_Pct
+Buy & Hold SPY,28.91,18.72,17.95,1.04,0.99,-18.76,1.0,0.0
+Classic 60/40 (SPY/TLT),19.45,12.76,12.13,1.05,1.03,-12.7,1.0,0.0
+Equal-Weight (5 ETFs),35.74,22.93,13.32,1.72,1.7,-12.84,1.79,0.0
+Trailing Risk Parity (1/RV22),32.7,21.06,11.63,1.81,1.77,-10.59,1.99,2.78
+ML Forecast Risk Parity,34.81,22.36,11.75,1.9,1.87,-10.55,2.12,2.72
+10% Vol-Targeted ML Risk Parity,30.75,19.86,11.07,1.79,1.66,-8.92,2.23,4.12

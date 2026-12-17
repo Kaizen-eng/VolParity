@@ -1,0 +1,6 @@
+Asset,Asset_Class,Blend_W_Ridge,Naive_RMSE,HAR_RMSE,Blend_RMSE,Blend_MAE,Blend_R2,Blend_QLIKE,Naive_QLIKE,RMSE_Gain_vs_Naive_Pct,RMSE_Gain_vs_HAR_Pct,Significant_vs_Naive,CI_vs_Naive
+SPY,U.S. Large-Cap Equities (S&P 500),0.75,11.1427,9.7763,8.2813,4.8584,0.4277,0.4894,1.1059,25.7,15.3,True,"[-5.87, -0.90]"
+QQQ,U.S. Tech / Growth Equities (Nasdaq-100),0.65,12.8374,11.0779,9.5942,6.4881,0.3985,0.4305,1.0277,25.3,13.4,True,"[-5.98, -1.11]"
+IWM,U.S. Small-Cap Equities (Russell 2000),0.25,12.6694,10.6259,10.1668,6.5428,0.0345,0.4552,0.9676,19.8,4.3,True,"[-3.73, -1.42]"
+TLT,U.S. Long-Term Treasury Bonds (20+ Yr),0.25,6.279,5.0311,5.0915,3.8674,-0.1392,0.2619,0.6561,18.9,-1.2,True,"[-1.89, -0.46]"
+GLD,Gold Bullion ETF (Inflation / Crisis Hedge),0.2,8.392,7.621,7.2804,4.9924,0.1799,0.3425,0.5226,13.2,4.5,False,"[-2.93, 0.35]"

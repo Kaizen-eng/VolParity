@@ -1,0 +1,33 @@
+{
+  "source": "Yahoo Finance (yfinance)",
+  "start_date_actual": "2016-01-04",
+  "end_date_actual": "2025-12-31",
+  "n_rows": 2514,
+  "core_columns": [
+    "SPY_Open",
+    "SPY_High",
+    "SPY_Low",
+    "SPY_Close",
+    "SPY_Volume",
+    "VIX_Close",
+    "TNX_Close",
+    "QQQ_Close",
+    "GLD_Close"
+  ],
+  "multi_asset_n_columns": 30,
+  "missing_values_core": {
+    "SPY_Open": 0,
+    "SPY_High": 0,
+    "SPY_Low": 0,
+    "SPY_Close": 0,
+    "SPY_Volume": 0,
+    "VIX_Close": 0,
+    "TNX_Close": 1,
+    "QQQ_Close": 0,
+    "GLD_Close": 0
+  },
+  "missing_values_multi_nonzero": {
+    "TNX_Close": 1
+  },
+  "duplicate_dates": 0
+}

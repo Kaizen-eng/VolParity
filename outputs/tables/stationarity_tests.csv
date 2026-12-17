@@ -1,0 +1,5 @@
+series,adf_stat,adf_pvalue,adf_lags,kpss_stat,kpss_pvalue,kpss_lags,verdict
+SPY_Close (Raw Price),0.7582,0.9909303154893659,9,7.5038,0.01,30,Non-stationary I(1)
+SPY_LogRet (Daily Log Return),-16.1954,4.1290794724080554e-29,8,0.0284,0.1,4,Stationary I(0)
+RV_5d (5-Day Realized Volatility %),-5.9167,2.5626741115084903e-07,24,0.426,0.06593080299658696,28,Stationary I(0)
+VIX_Close (Implied Volatility),-5.3265,4.825104347809437e-06,9,0.9608,0.01,29,Trend/Borderline stationary

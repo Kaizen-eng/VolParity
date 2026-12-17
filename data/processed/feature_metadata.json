@@ -1,0 +1,26 @@
+{
+  "rows_before_warmup_trim": 2514,
+  "rows_modeled": 2310,
+  "warmup_and_tail_dropped": 204,
+  "n_feature_columns": 37,
+  "splits": {
+    "Train": {
+      "rows": 1563,
+      "start": "2016-10-17",
+      "end": "2022-12-30",
+      "pct_of_total": 67.7
+    },
+    "Validation": {
+      "rows": 374,
+      "start": "2023-01-03",
+      "end": "2024-06-28",
+      "pct_of_total": 16.2
+    },
+    "Test": {
+      "rows": 373,
+      "start": "2024-07-01",
+      "end": "2025-12-23",
+      "pct_of_total": 16.1
+    }
+  }
+}
